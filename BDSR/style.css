@@ -1,0 +1,183 @@
+/* Global */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #000000, #1a1a1a 70%);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+/* Card */
+.card {
+  position: relative;
+  text-align: center;
+  padding: 50px 80px;
+  border-radius: 25px;
+  background: rgba(255, 215, 0, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 50px rgba(255, 215, 0, 0.3),
+              inset 0 0 20px rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.4);
+  z-index: 2;
+  animation: fadeIn 2s ease;
+}
+
+/* Title */
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4rem;
+  margin: 0;
+  background: linear-gradient(90deg, #FFD700, #FFB700, #fff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s infinite linear;
+}
+
+/* Subtitle */
+.subtitle {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+/* Button */
+#musicBtn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #FFD700, #FF8C00);
+  color: #000;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+  transition: transform 0.3s ease, opacity 0.3s;
+}
+#musicBtn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Sparkles */
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: gold;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: floatSparkle linear infinite;
+  box-shadow: 0 0 10px gold;
+}
+@keyframes floatSparkle {
+  from { transform: translateY(0); opacity: 0.8; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* Balloons */
+.balloon {
+  position: absolute;
+  bottom: -150px;
+  width: 60px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fff, gold);
+  animation: rise linear infinite;
+  box-shadow: 0 0 15px rgba(255,215,0,0.8);
+}
+@keyframes rise {
+  0% { transform: translateY(0) scale(1); opacity: 0.9; }
+  100% { transform: translateY(-120vh) scale(1.2); opacity: 0; }
+}
+
+/* Welcome Page */
+.welcome-body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #000, #1a1a1a 70%);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.welcome-container {
+  text-align: center;
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+.welcome-title {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #FFD700, #FF8C00, #fff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s infinite linear;
+}
+
+#welcomeBtn {
+  margin-top: 30px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #FFD700, #FF8C00);
+  color: #000;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.5s;
+}
+
+#welcomeBtn.show {
+  opacity: 1;
+}
+
+#welcomeBtn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Sparkles */
+.sparkle {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: gold;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: floatSparkle linear infinite;
+  box-shadow: 0 0 10px gold;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes floatSparkle {
+  from { transform: translateY(0); opacity: 0.8; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
